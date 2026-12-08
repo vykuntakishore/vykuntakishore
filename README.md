@@ -2,7 +2,7 @@
 
 # 👋 Hi, I'm Vykunta Kishore
 
-### Data Engineer | Snowflake | Databricks | Data Analytics
+### Data Engineer | Databricks | Data Analytics
 
 Building reliable data pipelines, exploring modern data platforms, and learning something new every day.
 
@@ -16,7 +16,7 @@ Building reliable data pipelines, exploring modern data platforms, and learning 
 ## 💫 About Me
 
 *  Data Engineer focused on building **scalable, reliable, and analytics-ready data pipelines**
-*  Working with **Python, SQL, PySpark, Snowflake, Airflow, dbt, and Data Modeling**
+*  Working with **Python, SQL, PySpark, Databricks, Snowflake, Airflow, dbt, and Data Modeling**
 *  Strengthening my expertise in **Databricks, Apache Spark, Delta Lake, and Lakehouse Architecture**
 *  Currently exploring **AI/ML and its integration with modern data platforms**
 *  Interested in **Data Engineering, Cloud, Automation, AI/ML, and reliable Data Products**
